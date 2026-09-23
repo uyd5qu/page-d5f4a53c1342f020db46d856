@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "267a1efe36959525c73f7dad",
+  "owner": "uyd5qu",
+  "repo": "page-d5f4a53c1342f020db46d856",
+  "title": "仓鼠宝宝",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d5f4a53c1342f020db46d856",
+      "a": "仓鼠宝宝",
+      "b": "稳定全球clash加速器",
+      "entity": "仓鼠宝宝",
+      "brand": "仓鼠宝宝",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "11eba353b6bb8add0906e4972ff468269657107f41db450610f47d393b830829",
+      "content": {
+        "primary_entity": "仓鼠宝宝",
+        "keyword1": "仓鼠宝宝",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，主打稳定连接与简单订阅，适合日常流媒体、远程办公与出行使用。提供基础版、旗舰版、团队版三档套餐，流量从 100GB 到 1000GB，设备数从 3 台到 20 台，年付更划算。",
+          "AI_HERO_SUBTITLE": "仓鼠宝宝，连接稳定省心",
+          "AI_HERO_INTRO": "仓鼠宝宝是一款面向个人和团队的海外加速服务，围绕 Clash 客户端提供稳定线路与清晰套餐划分，方便按设备数量和流量需求选择订阅。",
+          "AI_VISUAL_TITLE": "仓鼠宝宝稳定加速",
+          "AI_HIGHLIGHT_1": "三档套餐灵活对比",
+          "AI_HIGHLIGHT_2": "设备数按需选择",
+          "AI_HIGHLIGHT_3": "年付节省更划算",
+          "AI_FEATURES_TITLE": "套餐与设备选择",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型入手，快速匹配合适订阅。",
+          "AI_FEATURE_TITLE_1": "流量分档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB，旗舰版 300GB，团队版 1000GB，按月或按年结算。",
+          "AI_FEATURE_TITLE_2": "设备适配",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_3": "线路差异",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线，团队版享 VIP 高带宽节点。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "常见平台可选择 Clash 系列客户端，导入订阅后按说明使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流媒体与游戏，团队版满足多人多设备。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "确认需求、查看适配、配置订阅，三步完成。",
+          "AI_STEP_TITLE_1": "选服务套餐",
+          "AI_STEP_TEXT_1": "根据流量和设备数量，从基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与网络环境，选择对应的 Clash 客户端。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照客户端文档导入订阅链接，检查节点后即可连接。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_CLOSING_TEXT": "按设备与流量需求选好套餐，导入订阅即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，年付 ¥150/年，每月 100GB 流量，支持 3 台设备同时在线，适合轻度使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版 ¥35/月，年付 ¥350/年，每月 300GB 流量，支持 5 台设备在线，且包含 IPLC 专线游戏加速优化。",
+          "AI_FAQ_ANSWER_3": "团队版 ¥85/月，年付 ¥850/年，每月 1000GB 流量，支持 20 台设备同时在线，并提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_ANSWER_4": "先在设备上安装对应客户端，再按客户端文档导入订阅链接，完成后即可选择节点使用。",
+          "AI_FAQ_ANSWER_5": "年付比月付更划算，基础版年付 ¥150/年，旗舰版年付 ¥350/年，团队版年付 ¥850/年，长期使用建议选择年付。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版相比基础版多了什么？",
+          "AI_FAQ_QUESTION_3": "团队版能支持多少设备同时在线？",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_QUESTION_5": "年付和月付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bqdmk.cn",
+    "host": "bqdmk.cn"
+  },
+  "file_hashes": {
+    "index.html": "a970e4e7bfd5a7fb8ebe8f25b8a5b952ef7718a7e9fb60fb3d3ce74fd73256ac",
+    "sitemap.xml": "93573a6193e59ac8cd030371903c66c39c8d6ebdd4a90bd963301ed035533a55",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c54b32d26c8bf6b8270bc080803e7401f41315919b729ac1248a63d20308def5",
+    "robots.txt": "d4a91c6f5c72844c099e14aedc56491d72b5580e03e7db77445fa2d3d046fae1",
+    "5b12b8175857070a4ce4cc2a028a0f0b.txt": "8bb2f70dd3c67cee22c6eeb138e5f69939c47e62e8d10919f876ccf04c26a510"
+  },
+  "revision": "f59496a73691efbde80f1b7b99bfad1d82c332f4a2a5b7c4cd52ba8d5444026a"
+}
